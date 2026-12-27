@@ -1,0 +1,14 @@
+{
+  "name": "mac-desktop-appium-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Appium 4 and the mac2 driver against a macOS app, with identifier and label locators",
+  "scripts": {
+    "test": "node --test tests/",
+    "page-source": "node scripts/page-source.ts"
+  },
+  "devDependencies": {
+    "webdriverio": "10.2.0"
+  }
+}
